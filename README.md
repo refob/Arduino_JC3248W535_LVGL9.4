@@ -21,7 +21,7 @@ IMG/mp3_player.jpg
 8. Compile and burn the code - be patient, it took ~ 16 minutes on my machine. The Sketch used 1992559 bytes.
 9. Prepare an SD card with MP3 files - you can use the exmaples provided by manufacturer see SD_MMC
  
-IMG/squareline_UI.jpg
+IMG/squareline_UI.png
  
 ## Build the GUI using SquareLine
 1. Download and install [SquareLine Studio 1.5.4](https://squareline.io/downloads)
@@ -39,5 +39,5 @@ IMG/squareline_UI.jpg
 
 You will now find the new generated UI files ui_Main.c and ui_Main.h in <ProjectDir>/\mp3_player\UI_export. You can copy these files to <ProjectDir>\mp3_player\Arduino\mp3_player and recompile the Arduino sketch.
 
-IMG/mp3_player_hierarchy.jpg
+IMG/mp3_player_hierarchy.png
 
